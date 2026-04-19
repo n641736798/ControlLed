@@ -1,0 +1,33 @@
+# Qt编译生成文件
+Makefile
+*.pro.user
+*.pro.user.*
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+*.moc
+*.o
+*.out
+*.app
+*.exe
+*.dll
+*.so
+*.dylib
+release/
+debug/
+build/
+*.ilk
+*.pdb
+*.log
+
+# 临时文件
+*~
+*.swp
+*.bak
+.DS_Store
+Thumbs.db
+
+# 固件编译文件
+firmware/build/
+firmware/*.hex
+firmware/*.bin
